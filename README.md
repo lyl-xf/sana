@@ -3,9 +3,9 @@
 [sana云平台使用说明看这里！](https://lyl-xf.github.io/)
 请下载最新发布的版本进行使用哦！
 
-针对于边缘设备设备接入有下面两个程序：
+针对于边缘设备设备可以参考下面两个程序：
 
-浏览器版：[IoTGataway](https://github.com/lyl-xf/IoTGataway) 。
+浏览器版：[gateway](https://github.com/lyl-xf/IoTGataway) 。
 
 C端GUI版本：[lana](https://github.com/lyl-xf/lana)。
 
